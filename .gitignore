@@ -1,0 +1,30 @@
+# Dependencies & build output
+node_modules/
+dist/
+.wrangler/
+.vercel/
+pages_upload/
+.pages_upload/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+secrets/
+test_wallets/
+*.wif
+*.key
+*.pem
+SECRETS*.bat
+
+# Databases & logs
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+
+# Local temp & OS files
+.tmp/
+tmp/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "name": "fennec-swap",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Fennec Swap \u2014 Fractal Bitcoin DEX, fair bonding-curve launchpad, BIP-322 verifier & Proof-of-Reserves primitives",
+  "homepage": "https://fennecfb.com",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.7",
+    "@noble/hashes": "^1.8.0",
+    "@scure/base": "^1.2.6",
+    "@scure/btc-signer": "^1.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
